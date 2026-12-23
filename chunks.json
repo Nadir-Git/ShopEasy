@@ -1,0 +1,102 @@
+[
+  {
+    "id": 0,
+    "source": "delivery.pdf",
+    "text": "HARBORLINE RETAIL CO. • POLICY REFERENCE Delivery Policy and Transit Schedule Document ID: POL-DEL-01 | Effective Date: 1 January 2027 | Version: 3.1 | Audience: Customers and Support 1. Shipping Zones and Delivery Tiers Harborline Retail Co. dispatches online orders from two fictional fulfillment hubs: Northgate Depot (Zone A) and Portview Hub (Zone B). Orders confirmed before 14:00 local time on business days leave the warehouse the same day. Service Tier Zone A Transit Zone B Transit"
+  },
+  {
+    "id": 1,
+    "source": "delivery.pdf",
+    "text": "day. Service Tier Zone A Transit Zone B Transit Standard Fee Free-Shipping Threshold Economy Ground 4 to 6 business days 6 to 8 business days PKR 250 Orders of PKR 4,500 or more Standard Courier 2 to 3 business days 3 to 5 business days PKR 450 Orders of PKR 8,000 or more Priority Air Next business day 2 business days PKR 950 Not eligible for free shipping Scheduled Heavy Freight 5 to 7 business days 7 to 10 business days PKR 2,400 Orders of PKR 45,000 or more 2. Delivery Attempts and Unclaimed"
+  },
+  {
+    "id": 2,
+    "source": "delivery.pdf",
+    "text": "45,000 or more 2. Delivery Attempts and Unclaimed Parcels Couriers make up to three delivery attempts across consecutive business days between 09:00 and 20:00. After the first missed attempt, the recipient receives an SMS link to choose a new date or redirect the parcel to a Harborline Pickup Locker. Pickup Lockers hold parcels for 96 hours without charge. Unclaimed parcels return automatically to Northgate Depot, and a PKR 350 restocking transit fee applies if the customer requests"
+  },
+  {
+    "id": 3,
+    "source": "delivery.pdf",
+    "text": "transit fee applies if the customer requests re-dispatch. 3. Split Shipments and Damaged Transit Packaging Orders containing both small electronics and oversized home appliances ship in separate consignments at no extra delivery charge. If an outer carton arrives crushed or wet, customers should record a photo before opening and report the issue to support@harborline-example.test within 48 hours of delivery timestamp. • • • Harborline Retail Co. — RAG Test Corpus (Fictional Data) Page 1 of 1"
+  },
+  {
+    "id": 4,
+    "source": "order-tracking-and-cancellation.pdf",
+    "text": "HARBORLINE RETAIL CO. • POLICY REFERENCE Order Tracking and Cancellation Policy Document ID: POL-TRK-04 | Effective Date: 1 January 2027 | Version: 3.1 | Audience: Customers and Support 1. Order Lifecycle and Tracking Milestones Every confirmed checkout receives a 12-character tracking reference formatted as TRK-HL-XXXXXX. Customers can check live scans on the Order Lookup page or via SMS replies sent to short code 88410. Status Label Operational Meaning Customer Cancellation Allowed Order"
+  },
+  {
+    "id": 5,
+    "source": "order-tracking-and-cancellation.pdf",
+    "text": "Meaning Customer Cancellation Allowed Order Placed Payment check queued; stock not yet reserved Yes, instant self-service Confirmed & Picking Inventory reserved at Northgate Depot or Portview Hub Yes, instant self-service Packed — Label Printed Carton sealed and staged on courier dock Request review (best-effort hold) In Transit Handed over to courier line-haul network No; refuse delivery or use returns Out for Delivery Loaded on local van for same-day drop-off No; refuse delivery at door 2."
+  },
+  {
+    "id": 6,
+    "source": "order-tracking-and-cancellation.pdf",
+    "text": "same-day drop-off No; refuse delivery at door 2. Cancellation Cutoffs and Partial Changes Self-service cancellation remains open in the portal until the warehouse scans the parcel into Packed — Label Printed status. Delivery street addresses cannot be edited after dispatch; customers may instead divert eligible parcels to a Harborline Pickup Locker before 07:00 on the delivery morning. Removing a single item from a multi-item order cancels the line item only if the remaining cart still meets"
+  },
+  {
+    "id": 7,
+    "source": "order-tracking-and-cancellation.pdf",
+    "text": "line item only if the remaining cart still meets any applied bundle rule. 3. Delayed Tracking Scans If a parcel shows no scan movement for 72 consecutive hours during regional transit, the system flags it as Trace Open. Support opens a carrier inquiry within 1 business day and offers either a free replacement dispatch or full refund if the parcel is not located within 5 business days. • • • Harborline Retail Co. — RAG Test Corpus (Fictional Data) Page 1 of 1"
+  },
+  {
+    "id": 8,
+    "source": "payment-methods.pdf",
+    "text": "HARBORLINE RETAIL CO. • POLICY REFERENCE Payment Methods and Billing Rules Document ID: POL-PAY-03 | Effective Date: 1 January 2027 | Version: 3.1 | Audience: Customers and Support 1. Accepted Payment Instruments All online prices on Harborline Retail Co. are listed in Pakistani Rupees (PKR) and include applicable fictional sales tax of 15% unless a product page marks an item as tax-exempt. Payment Method Order Limit Handling Surcharge Settlement Timing Visa and Mastercard (Debit/Credit) PKR"
+  },
+  {
+    "id": 9,
+    "source": "payment-methods.pdf",
+    "text": "Timing Visa and Mastercard (Debit/Credit) PKR 500 to PKR 500,000 PKR 0 Instant authorization Instant Bank Transfer (Raast / IBFT) PKR 500 to PKR 750,000 PKR 0 Up to 15 minutes Mobile Wallets (PayWave-PK, EasyPocket) PKR 200 to PKR 100,000 PKR 0 Instant settlement Cash on Delivery (COD) PKR 500 to PKR 25,000 PKR 120 verification fee Collected at doorstep Harborline Gift Card Up to PKR 50,000 per order PKR 0 Instant deduction 2. Installment Plans and Split Tender Orders above PKR 24,000 paid with"
+  },
+  {
+    "id": 10,
+    "source": "payment-methods.pdf",
+    "text": "Split Tender Orders above PKR 24,000 paid with participating credit cards qualify for 3-month (0% markup) or 6- month (4.5% flat processing fee) fixed monthly plans. Customers may combine one Harborline Gift Card with one card or mobile wallet payment on the same checkout screen. COD cannot be combined with promotional installment plans or custom-cut freight orders. 3. Failed Authorizations and Duplicate Charges When a payment gateway times out, banks may display a temporary pending hold for up"
+  },
+  {
+    "id": 11,
+    "source": "payment-methods.pdf",
+    "text": "banks may display a temporary pending hold for up to 72 hours. Harborline only captures funds once an order number starting with HL-2027- is generated. Any duplicate settled charge is reversed automatically during nightly reconciliation at 23:30 PKT. • • • Harborline Retail Co. — RAG Test Corpus (Fictional Data) Page 1 of 1"
+  },
+  {
+    "id": 12,
+    "source": "returns-and-refunds.pdf",
+    "text": "HARBORLINE RETAIL CO. • POLICY REFERENCE Returns and Refunds Policy Document ID: POL-RET-02 | Effective Date: 1 January 2027 | Version: 3.1 | Audience: Customers and Support 1. Return Window and Condition Rules Most unused items purchased directly from Harborline Retail Co. qualify for return within 30 calendar days from the courier-confirmed delivery date. Items must include original manufacturer boxes, serial labels, cables, and printed manuals. Product Category Return Window Return Pickup"
+  },
+  {
+    "id": 13,
+    "source": "returns-and-refunds.pdf",
+    "text": "Product Category Return Window Return Pickup Fee Refund Method Apparel and Footwear 30 calendar days Free first exchange; PKR 200 refund pickup Original method or store credit Small Home Electronics 14 calendar days PKR 300 unless defective Original method Sealed Personal Care Unopened only (14 days) PKR 200 Store credit only Clearance Final-Sale Items Not returnable unless faulty Free if verified faulty Replacement or original method 2. Non-Returnable Items Digital gift codes and downloadable"
+  },
+  {
+    "id": 14,
+    "source": "returns-and-refunds.pdf",
+    "text": "Items Digital gift codes and downloadable software keys once revealed in the customer account portal. Custom-cut shelving boards and monogrammed travel bags built to customer dimensions. Consumable printer cartridges whose tamper-evident foil seal has been broken. 3. Refund Processing Timelines Quality inspection at Northgate Depot finishes within 3 business days after parcel arrival. Approved refunds are released within 2 business days of inspection sign-off. Debit and credit card refunds"
+  },
+  {
+    "id": 15,
+    "source": "returns-and-refunds.pdf",
+    "text": "sign-off. Debit and credit card refunds normally appear on bank statements 5 to 7 business days after release. Mobile wallet refunds settle within 24 hours of release. Cash-on-Delivery (COD) orders are refunded via IBFT bank transfer or Harborline Wallet credit, whichever the customer selects in the return portal. • • • • • • Harborline Retail Co. — RAG Test Corpus (Fictional Data) Page 1 of 1"
+  },
+  {
+    "id": 16,
+    "source": "warranty.pdf",
+    "text": "HARBORLINE RETAIL CO. • POLICY REFERENCE Limited Product Warranty Policy Document ID: POL-WAR-05 | Effective Date: 1 January 2027 | Version: 3.1 | Audience: Customers and Support 1. Limited Hardware Warranty Coverage Harborline Retail Co. provides a fictional limited warranty covering manufacturing defects in materials and workmanship under normal household use. Warranty duration starts on the original invoice date. Equipment Group Standard Warranty Covered Components Typical Turnaround"
+  },
+  {
+    "id": 17,
+    "source": "warranty.pdf",
+    "text": "Warranty Covered Components Typical Turnaround Harborline Home Appliances 24 months Motors, heating coils, control boards 7 to 10 business days Audio and Desk Accessories 12 months Drivers, USB-C ports, internal switches 5 business days Rechargeable Battery Packs 6 months Cells failing below 70% rated capacity 5 business days Cables, Straps, and Cases 90 days Connector joints and factory stitching Direct swap if in stock 2. Exclusions Not Covered by Warranty Cracked screens, dented housings,"
+  },
+  {
+    "id": 18,
+    "source": "warranty.pdf",
+    "text": "by Warranty Cracked screens, dented housings, liquid ingress, or sand damage caused by drops or spills. Faults linked to unstable mains voltage above 250 V AC or unapproved third-party power adapters. Devices opened, soldered, or modified outside an authorized Harborline Service Desk. 3. How to File a Warranty Claim Keep the PDF invoice number (format INV-HL-YYYY-NNNN) and the unit serial sticker intact. Proof of purchase is mandatory for all warranty repairs. Submit serial photos and a short"
+  },
+  {
+    "id": 19,
+    "source": "warranty.pdf",
+    "text": "repairs. Submit serial photos and a short fault video through the Warranty Desk portal. Approved claims receive a prepaid drop-off code for Northgate Service Desk or Portview Service Desk. If a covered model is discontinued and cannot be repaired, Harborline issues a store voucher equal to the invoice price paid. • • • Harborline Retail Co. — RAG Test Corpus (Fictional Data) Page 1 of 1"
+  }
+]
